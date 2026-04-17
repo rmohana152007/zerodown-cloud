@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>ZeroDown Cloud</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>ZeroDown Cloud Dashboard</h1>
+
+<!-- URL input -->
+<input type="text" id="appurl" placeholder="Enter  URL" style="padding:10px;width:300px;">
+<br><br>
+<button onclick="connectApp()">Connect App</button>
+
+<h3>Connected App: <span id="appname">Not Connected</span></h3>
+<div id="aiLoader" style="display:none;margin-top:10px;">
+    AI analyzing...
+   <div class="loader"></div>
+</div>
+
+<h3>Active Cloud: <span id="cloud">AWS</span></h3>
+<div class="statusbox">
+<h3>System Status</h3>
+<p>App Status: <span id="appstatus" style="color:#00ff9d;">Connected</span></p>
+<p>AI Engine: <span id="ai">Active</span></p>
+<p>Threat Level: <span id="threat">Low</span></p>
+<p>Server Health: <span id="health">Stable</span></p>
+<p>AI Prediction: <span id="prediction">Normal</span></p>
+
+</div>
+
+
+<br>
+
+<button onclick="simulateFailure()">Simulate Region Crash</button>
+<button onclick="simulateAttack()">Simulate Cyber Attack</button>
+
+<!-- popup -->
+<div id="popup" class="popup">
+   <div class="box">
+      <h2>ZeroDown Simulation</h2>
+      <p id="text">Starting...</p>
+      <div class="loader"></div>
+      <div id="connectFlash" class="flash">
+   <div class="flashcontent">
+      ✅ CONNECTED 
+   </div>
+</div>
+
+   </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
